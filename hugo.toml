@@ -1,0 +1,78 @@
+baseURL = "https://cyberkashif.com/"
+languageCode = "en"
+title = "Mohd Kashif | SOC Analyst"
+theme = "coder"
+
+[params]
+  author = "Mohd Kashif"
+  info = "SOC Analyst | Blue Team | Detection Engineering"
+  description = "Notes on security monitoring, incident response, and things I'm learning"
+  keywords = "soc,blue team,security,siem,incident response,detection"
+  avatarurl = "images/avatar.jpg"   # put your headshot in /static/images/
+  favicon_32 = "images/favicon-32x32.png"
+
+  colorScheme = "auto"     # "auto", "light", or "dark"
+  hidecolorschemetoggle = false
+
+[[params.social]]
+  name = "GitHub"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/cyberkashif/"
+
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 2
+  url = "https://linkedin.com/in/cyberkashif/"
+
+[[params.social]]
+  name = "Instagram"
+  icon = "fa-brands fa-instagram fa-2x"
+  weight = 3
+  url = "https://instagram.com/cyberkashif/"
+
+[[params.social]]
+  name = "Reddit"
+  icon = "fa-brands fa-reddit fa-2x"
+  weight = 4
+  url = "https://reddit.com/user/cyberkashif/"
+
+[[params.social]]
+  name = "YouTube"
+  icon = "fa-brands fa-youtube fa-2x"
+  weight = 5
+  url = "https://youtube.com/@cyberkashif"
+
+[[params.social]]
+  name = "X"
+  icon = "fa-brands fa-x fa-2x"
+  weight = 5
+  url = "https://x.com/@cyber_kashif"
+
+[[params.social]]
+  name = "TryHackMe"
+  icon = "fa-solid fa-user-secret fa-2x"
+  weight = 6
+  url = "https://tryhackme.com/p/cyberkashif"
+
+[[menu.main]]
+  name = "About"
+  weight = 1
+  url = "about/"
+[[menu.main]]
+  name = "Blog"
+  weight = 2
+  url = "posts/"
+[[menu.main]]
+  name = "Projects"
+  weight = 3
+  url = "projects/"
+[[menu.main]]
+  name = "Contact me"
+  weight = 4
+  url = "contact/"
+[[menu.main]]
+  name = "Hire me"
+  weight = 5
+  url = "hire-me/"
