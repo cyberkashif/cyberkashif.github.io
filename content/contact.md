@@ -1,9 +1,13 @@
----
-title: "Contact"
-date: 2026-07-17
----
++++
+title = "Contact"
+date = 2026-07-27
+draft = false
++++
 
-I'm a junior SOC Analyst looking for opportunities in blue team / detection engineering roles.
+I'm always open to conversations about SOC roles, cybersecurity, or feedback on what I'm building here.
 
-- Email: you@example.com
-- Phone: 8808421688
+- **Email:** [work.kashif7@gmail.com](mailto:work.kashif7@gmail.com)
+- **LinkedIn:** [linkedin.com/in/cyberkashif](https://linkedin.com/in/cyberkashif)
+- **Location:** Lucknow, Uttar Pradesh, India
+
+Feel free to drop a message — I usually respond within a day or two.
