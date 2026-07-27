@@ -1,6 +1,6 @@
 +++ 
 draft = false
-date = 2026-07-26T09:52:10+05:30
+date = 2026-07-20T10:32:10+05:30
 title = "Mastering SOC Security: Attack Vectors, Vulnerabilities, and Best Practices - Part 2"
 description = "Discover everything about Security Operations Centers—from in-house SOC models to zero-day vulnerabilities. Learn how attack vectors work and protect your organization effectively."
 slug = "complete-guide-to-soc-security-vulnerabilities"

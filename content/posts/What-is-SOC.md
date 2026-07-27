@@ -1,6 +1,6 @@
 +++ 
 draft = false
-date = 2026-07-26T09:52:10+05:30
+date = 2026-07-20T09:52:10+05:30
 title = "What is a SOC? The Core Role of the Blue Team in Cybersecurity - Part 1"
 description = "Learn the fundamentals of a Security Operations Center (SOC) and explore why this vital blue team hub is essential for real-time cyber threat detection."
 slug = "introduction-to-soc"

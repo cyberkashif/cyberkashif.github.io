@@ -1,6 +1,6 @@
 +++ 
 draft = false
-date = 2026-07-26T09:52:10+05:30
+date = 2026-07-20T11:28:10+05:30
 title = "From Indicators to Insights: Mastering TTPs, IOCs, and Alert Triage in the SOC - Part 3"
 description = "Learn how SOC analysts use TTPs, IOCs, and alert triage to detect, prioritize, and respond to cyber threats. A practical guide for security professionals."
 slug = "TTPs vs IOCs: SOC Guide"
